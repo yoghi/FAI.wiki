@@ -1,0 +1,1 @@
+La necessità di FAI è quella di avere qualcosa dalla comunità per la comunità che permetta di gestirsi le cose senza necessità di un sistema centralizzato (fallimento) ma potendo collaborare con le altre realtà (federazione). 
