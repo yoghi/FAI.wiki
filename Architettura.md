@@ -23,3 +23,8 @@ Sarebbe anche interessante usare dei webhook per poter eseguire operazioni sui s
 
 Usando ad esempio mailgun o rifacendolo in casa con phpmailer direttamente è possibile a fronte di determinati eventi (Es: mail bounce N-esimo) invocare dei webhook particolari (Es: rimozione da sendy) 
 
+## funzionalità : history
+
+Sarebbe carino avere lo storico di tutte le azioni "macro" di un utente su tutto il sistema. 
+Oltre ad avere uno storico rieleggibile di tutte i messaggi che hanno causato dei cambiamento per avere un sistema sempre ripetibile da zero. 
+
