@@ -13,3 +13,7 @@ Tutto inizia attraverso l'upload di un file SQLITE con i dati dei censimenti.
 I messaggi nella coda potranno essere letti da tutti i sottoscrittori (pub/sub) e ognuno potrà in questo modo operare in maniera indipendente. 
 
 i sottoscrittori possono essere tranquillamente essere dei demoni gestiti via _supervisord_  
+
+Sarebbe anche interessante usare dei webhook per poter eseguire operazioni sui sistemi correlati (Es: sendy) in cui a fronte di un nuovo censito venga automaticamente messo nella lista X dell'utente Y 
+
+
