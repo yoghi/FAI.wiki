@@ -1,4 +1,6 @@
-# Architettura 
+# Idee funzionamento 
+
+## caso import
 
 Tutto inizia attraverso l'upload di un file SQLITE con i dati dei censimenti. 
 
@@ -16,4 +18,8 @@ i sottoscrittori possono essere tranquillamente essere dei demoni gestiti via _s
 
 Sarebbe anche interessante usare dei webhook per poter eseguire operazioni sui sistemi correlati (Es: sendy) in cui a fronte di un nuovo censito venga automaticamente messo nella lista X dell'utente Y 
 
+
+## caso check invio mail 
+
+Usando ad esempio mailgun o rifacendolo in casa con phpmailer direttamente è possibile a fronte di determinati eventi (Es: mail bounce N-esimo) invocare dei webhook particolari (Es: rimozione da sendy) 
 
