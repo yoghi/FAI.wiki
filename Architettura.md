@@ -28,3 +28,6 @@ Usando ad esempio mailgun o rifacendolo in casa con phpmailer direttamente è po
 Sarebbe carino avere lo storico di tutte le azioni "macro" di un utente su tutto il sistema. 
 Oltre ad avere uno storico rieleggibile di tutte i messaggi che hanno causato dei cambiamento per avere un sistema sempre ripetibile da zero. 
 
+## comunicazioni 
+
+Creare un UUID di identificazione delle chiamate di una certa "sessione" utente. In modo da trovare velocemente tutta la storia di quella sessione di lavoro. 
